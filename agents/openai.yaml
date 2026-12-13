@@ -1,0 +1,4 @@
+interface:
+  display_name: "Website SEO Quick Wins"
+  short_description: "Evidence-backed SEO audits with prioritized actions"
+  default_prompt: "Use $website-seo-quick-wins to audit this website and prioritize practical, evidence-backed improvements we can implement this week."
